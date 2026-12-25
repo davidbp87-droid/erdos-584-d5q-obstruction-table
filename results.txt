@@ -1,0 +1,5 @@
+q=2 n=64 e=64 degree=2 components=4 maxcomp=16 no_cycle_le8 delta2n2=1.0000
+q=3 n=486 e=729 degree=3 components=1 maxcomp=486 no_cycle_le8 delta2n2=2.2500
+q=5 n=6250 e=15625 degree=5 components=1 maxcomp=6250 no_cycle_le8 delta2n2=6.2500
+q=7 n=33614 e=117649 degree=7 components=1 maxcomp=33614 no_cycle_le8 delta2n2=12.2500
+Python exact girth: D(5,2)=16, D(5,3)=12, D(5,5)=10.
